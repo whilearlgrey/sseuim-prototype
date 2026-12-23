@@ -1,0 +1,28 @@
+/* 마지막 모바일 작품 목록 및 페이지 이동 보정 스타일 */
+
+@media(max-width:650px) {
+  .gallery-pagination {
+    gap: 5px;
+    margin-top: 28px;
+  }
+
+  .gallery-pagination button {
+    height: 36px;
+    min-width: 34px;
+    padding: 0 7px;
+  }
+
+  .gallery-tools {
+    align-items: flex-start;
+  }
+
+  .gallery-tools>div {
+    max-width: 70%;
+  }
+
+  .gallery-tools select {
+    min-width: 100px;
+    font-size: 12px;
+  }
+
+}
